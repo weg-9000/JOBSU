@@ -1,7 +1,7 @@
 {
   "name": "jobsu",
   "description": "JOBSU — 근거 기반 지원서(이력서·자소서) 3단계 에이전트. 포트폴리오(STAR+태그) → 기업 JD 핏 매칭 → 문항별 최적 답안. 결정론 스크립트로 정합성 보장, 서브에이전트로 탐색 격리.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": { "name": "JOBSU" },
   "keywords": ["자소서", "이력서", "지원서", "채용", "job-application", "STAR", "jobsu"],
   "license": "MIT"
