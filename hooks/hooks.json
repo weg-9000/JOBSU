@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "shell": "bash",
+            "command": "command -v python3 >/dev/null 2>&1 && PY=python3 || PY=python; \"$PY\" \"$CLAUDE_PLUGIN_ROOT/scripts/on_portfolio_change.py\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}
